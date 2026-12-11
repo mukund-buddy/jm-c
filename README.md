@@ -1,6 +1,6 @@
 # JSON + Markdown — Zero se Confident tak
 
-**[Live course dekho →](https://mukund-buddy.github.io/jm-c)**
+**[Live course dekho →]([https://mukund-buddy.github.io/jm-c](https://mukund-buddy.github.io/jm-c/))**
 
 Ek **single-file interactive tutorial** jo JSON aur Markdown dono sikhata hai — syntax se lekar real APIs, `jq`, JSON Schema, GFM aur ek poore project tak. Sab kuch ek HTML file mein: koi build step nahi, koi dependency nahi, koi server nahi. Download karo, double-click karo, padhna shuru karo.
 
